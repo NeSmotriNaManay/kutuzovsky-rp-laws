@@ -368,8 +368,10 @@
     {
       "title": "ПРОЦЕССУАЛЬНЫЙ КОДЕКС РО",
       "path": "docs/current/law-ПК.md",
-      "source": "sources/olegha/2026-11-11/toc/ПК.json",
-      "kind": "law"
+      "source": "sources/olegha/2026-11-18/toc/ПК.json",
+      "kind": "law",
+      "import_date": "2026-11-18",
+      "sha256": "3e9c4e230af20852e5969011fe7c5e7cf770c3be5c07ab666c539c0006bfdf3c"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ПОЛИЦИИ»",
@@ -1949,5 +1951,286 @@
     "docs/rules/ed1663b7.md": "docs/current/rules-15.md",
     "docs/rules/8d84dd4c.md": "docs/current/rules-3.md",
     "docs/rules/2d207ca8.md": "docs/current/rules-5.md"
-  }
+  },
+  "partial_updates": [
+    {
+      "date": "2026-11-18",
+      "documents": [
+        "docs/current/law-ПК.md"
+      ],
+      "snapshot": "sources/olegha/2026-11-18",
+      "files": [
+        {
+          "path": "codes.json",
+          "bytes": 2930,
+          "sha256": "051a460f2022e2f2001f4a9263ef0cca7dfee8d906949a96af385a8912297687"
+        },
+        {
+          "path": "dict.json",
+          "bytes": 1850775,
+          "sha256": "b2548bfad9287f32cacff2a1c5f6854d74de309b6b9601a75a101030556e2072"
+        },
+        {
+          "path": "dossier.json",
+          "bytes": 4068974,
+          "sha256": "efa119a00d0dda1778328f4ac5ec829d451a70413a6ba10850890a3c68581ddb"
+        },
+        {
+          "path": "home.json",
+          "bytes": 170440,
+          "sha256": "9750d0896c37d7182cb3a32c5baef02baad540aee0d46db58fbc9ba24fd9650f"
+        },
+        {
+          "path": "laws.json",
+          "bytes": 3749,
+          "sha256": "787334521fde03bba91e732492ec03818bb6198c6dc1a9e7d30a897a557a49a0"
+        },
+        {
+          "path": "penalty.json",
+          "bytes": 33782,
+          "sha256": "6397e89ed82e131b333d3b693de7318e31e0b76bd45df6ef8ebf78733833052f"
+        },
+        {
+          "path": "proc.json",
+          "bytes": 528386,
+          "sha256": "dbe454e72c6ffd04ffa52014fcad79e7696b82c613c43fafd023459d69cdfa03"
+        },
+        {
+          "path": "rules/1.json",
+          "bytes": 58449,
+          "sha256": "20e51c4ca825c7312c0860d132cb3a720a9ccf6fa039a1624c2182ace48b0c7e"
+        },
+        {
+          "path": "rules/10.json",
+          "bytes": 7831,
+          "sha256": "b9eb89bb8c988e264bd1661140bb946bfb8ffea1aa669c7cdb0113cf750bb18d"
+        },
+        {
+          "path": "rules/1047.json",
+          "bytes": 5947,
+          "sha256": "639bd635a35c8236e97564151987380e6488e8f3ab8a915db0e18a554df27d66"
+        },
+        {
+          "path": "rules/11.json",
+          "bytes": 82664,
+          "sha256": "26647f71e252825d3be56f420ad44be2ba3867529575edcfeaa0a8f5adf8db7b"
+        },
+        {
+          "path": "rules/12.json",
+          "bytes": 21186,
+          "sha256": "ed87446874d1b9adc5ccd29c1ebd892be307ad49a62eadb12a8eb5f20ef9ed4b"
+        },
+        {
+          "path": "rules/14.json",
+          "bytes": 9594,
+          "sha256": "29eb738079ede653b6e0369210773dcecf6f66720e006d40a41f523f74d8bc40"
+        },
+        {
+          "path": "rules/15.json",
+          "bytes": 17533,
+          "sha256": "96e7bee17141b9883c8515d2b1fccb912a645e3820af68c29056d270f7252c47"
+        },
+        {
+          "path": "rules/2.json",
+          "bytes": 19902,
+          "sha256": "53eeb665df7afaaab5fccec4719b6abb220596743cfa84d271ae8c4fa54ee1c0"
+        },
+        {
+          "path": "rules/20184.json",
+          "bytes": 25237,
+          "sha256": "a9578bcc88ed41fd1502599e8713c6e1669a925f87368abd1ed999cfce98460c"
+        },
+        {
+          "path": "rules/3.json",
+          "bytes": 33299,
+          "sha256": "053bb080599d011da27a92fe5320e561987f2c9b7417f378850e35193d4916db"
+        },
+        {
+          "path": "rules/32940.json",
+          "bytes": 5864,
+          "sha256": "b33fb9b7c76fcfc3e04965fe778b0f99d214897257693fd4a338ee36302403bf"
+        },
+        {
+          "path": "rules/4.json",
+          "bytes": 8930,
+          "sha256": "a9fca6291865d6861f15b2ab7416f091734b7c8a04c88c37bef741e54fdcd54d"
+        },
+        {
+          "path": "rules/5.json",
+          "bytes": 30848,
+          "sha256": "08ded917051996ea9ccba97d5c543519aa3e663da5acb9c5dca6d59c3225eb0c"
+        },
+        {
+          "path": "rules/5353.json",
+          "bytes": 1643,
+          "sha256": "e0cd2067b5ce14c4b8789c984cc9a3edaca0f92e8e41a894460affc6acfb2e65"
+        },
+        {
+          "path": "rules/6.json",
+          "bytes": 7401,
+          "sha256": "01c0394ce7e438d69bf713fab4e6f6c175e3394a5345cb6c7d8aa571cab7a0fe"
+        },
+        {
+          "path": "rules/7.json",
+          "bytes": 19683,
+          "sha256": "a94b7131670d5a67845ab32c468bf22b45dd7799a3b839d6395e7eb26c9c9fea"
+        },
+        {
+          "path": "rules_docs.json",
+          "bytes": 1673,
+          "sha256": "8aa139eb6e9b9ee98c7b15da708bd4e4b504e35e7fd358157c4804a71584c129"
+        },
+        {
+          "path": "toc/Адв..json",
+          "bytes": 44876,
+          "sha256": "df40cc1e5e9ab2f085ec37c58cfec1c5048ca5c20d97db50b73540ca7fd538e1"
+        },
+        {
+          "path": "toc/ВС.json",
+          "bytes": 68377,
+          "sha256": "be1baf768e33b210b5db893dc1a2fbefb46fe8ed7e97b35fce9480a58b0c129c"
+        },
+        {
+          "path": "toc/Выборы.json",
+          "bytes": 17204,
+          "sha256": "f597d087661b83d2df85232d268236dc716701bba8bbee7ce88da78e2dd18ed7"
+        },
+        {
+          "path": "toc/ГД.json",
+          "bytes": 73132,
+          "sha256": "bc24fe440155debeaad9ac5d600210dddd449473ffe4d1e54ddd1c90385a76f6"
+        },
+        {
+          "path": "toc/ГИБДД.json",
+          "bytes": 136074,
+          "sha256": "93b670d0636654256ebd5c496066eb964dff6264640def3b20b9ad16600ddcb3"
+        },
+        {
+          "path": "toc/Госслуж..json",
+          "bytes": 33731,
+          "sha256": "d867a5eb03272b103ad359666d4f2849c89a1653da5e0320a1a4db9440065dc6"
+        },
+        {
+          "path": "toc/Гостайна.json",
+          "bytes": 35942,
+          "sha256": "6661d8886a25afbb63bf8d0c8840a121b776f3e24d5518c4cc5e512ca37ed9d8"
+        },
+        {
+          "path": "toc/Здрав..json",
+          "bytes": 68140,
+          "sha256": "eeaafad52c3819ab099383131bee8016bf32a2c63236565decadf43f51fb4906"
+        },
+        {
+          "path": "toc/КоАП.json",
+          "bytes": 184018,
+          "sha256": "2fcedee3d469a82a3b23ccd4e1fae3c86cbba2f11cec5eefb33cdcae913ff497"
+        },
+        {
+          "path": "toc/Конст..json",
+          "bytes": 103236,
+          "sha256": "93c448038b8d3f0b4d88af3f488a110b234d59d31dcd80d3f933a0771234e3ec"
+        },
+        {
+          "path": "toc/Минист..json",
+          "bytes": 118942,
+          "sha256": "6ff893764207232cf6e6d163e1ac37e4fcafc9f3da1dc180e8c628be1210eca5"
+        },
+        {
+          "path": "toc/НЕПР.json",
+          "bytes": 70584,
+          "sha256": "4334b68d8ee56da4c63b3fc553c93ec626f67057dca3f3d70575a1a610800137"
+        },
+        {
+          "path": "toc/Оруж..json",
+          "bytes": 72357,
+          "sha256": "7cfbfc51cd0324068cb54febd4935e84153d52ae41e033adb2509ea3cf6b89d2"
+        },
+        {
+          "path": "toc/Парт..json",
+          "bytes": 62807,
+          "sha256": "76fcee606412b401b94e96bcadaaa76768e532e1e9be85c551ac189ea8487c2b"
+        },
+        {
+          "path": "toc/ПДД.json",
+          "bytes": 141909,
+          "sha256": "76a1772ce992be543b9085f63e5a0309724727bf603d2853401d5bb688d4e3c9"
+        },
+        {
+          "path": "toc/ПК.json",
+          "bytes": 369470,
+          "sha256": "3e9c4e230af20852e5969011fe7c5e7cf770c3be5c07ab666c539c0006bfdf3c"
+        },
+        {
+          "path": "toc/Полиц..json",
+          "bytes": 108746,
+          "sha256": "e8ae1a8f89f4c6942b37c4f72cf1e6e17096cfebd6d6a14121f6b5d7f2b9c648"
+        },
+        {
+          "path": "toc/Прав..json",
+          "bytes": 141569,
+          "sha256": "a05db9c01f3418393fc324a9c86b6272c8ad7dd2c54ed210bfcfc9167fec00b7"
+        },
+        {
+          "path": "toc/Предпр..json",
+          "bytes": 31299,
+          "sha256": "e225298c9e160acdb65b39b5ec41fee26e7527695361fd935c06bfdad36c9dd8"
+        },
+        {
+          "path": "toc/Прок..json",
+          "bytes": 199154,
+          "sha256": "4c40fb239724296a2cdb91dc0addd9839525312a3e60667dc28239a888c36f65"
+        },
+        {
+          "path": "toc/Режим..json",
+          "bytes": 31510,
+          "sha256": "9fa48651ebef7e9ac0d158abe9769782a6fbaf4703fad0cf5a0793b08257c61a"
+        },
+        {
+          "path": "toc/СК.json",
+          "bytes": 108087,
+          "sha256": "14dffb8902a543517bcf7a420ccc12fc4627d9578f7f01ff3a48a8e211780881"
+        },
+        {
+          "path": "toc/Суд..json",
+          "bytes": 192890,
+          "sha256": "4a970d2f6a0c40c45661bf7f548004228953b4b74fd8b605fdc10d65c4045f94"
+        },
+        {
+          "path": "toc/Терр..json",
+          "bytes": 237775,
+          "sha256": "c39b97bde1406d328c1f721e5357f145232313666afefb721c242ff6a90486f7"
+        },
+        {
+          "path": "toc/ТК.json",
+          "bytes": 121424,
+          "sha256": "da0d35ff561f4444a619af2cf50ee1ba796bc5f14641a349218267e1d65dffdc"
+        },
+        {
+          "path": "toc/УК.json",
+          "bytes": 266521,
+          "sha256": "a32b7d31873e11fe37965a0048143b69a56911a5aa5cebc80b8189dd6282ffa0"
+        },
+        {
+          "path": "toc/ФСБ.json",
+          "bytes": 143015,
+          "sha256": "e3d463aeeecb75a69c0aec74da63f648a3623e1326b44f0493f7554129ecae43"
+        },
+        {
+          "path": "toc/ФСО.json",
+          "bytes": 85754,
+          "sha256": "f112db13a9dafb9d568483384554cf9974022f5e117b8d35bc26c23ec565ed61"
+        },
+        {
+          "path": "toc/Этика.json",
+          "bytes": 88432,
+          "sha256": "14c58e1e37535ce9c7bc332e06da28090264787f95a4e629abeb9287b287ba12"
+        },
+        {
+          "path": "units.json",
+          "bytes": 3291651,
+          "sha256": "3e17e7d94ff21329115a66ed5354302a4b8a06803b32f69f535ccc7000fbf02f"
+        }
+      ]
+    }
+  ]
 }
