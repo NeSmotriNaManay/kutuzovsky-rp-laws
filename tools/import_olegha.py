@@ -116,5 +116,5 @@ archive=root/'sources'/'previous-generated';archive.mkdir(exist_ok=True)
 for name in ['ALL-LAWS.md','FAQ.md','faq-index.json']:
     dest=archive/(a.date+'-'+name)
     if (root/name).exists() and not dest.exists(): dest.write_bytes((root/name).read_bytes())
-write(root/'ALL-LAWS.md','# Основные законы и правила: '+a.date+'\n\nЯвные поправки: AMENDMENTS.md. Дополнительные старые уставы — в README.md.\n\n'+'\n\n---\n\n'.join((root/d['path']).read_text(encoding='utf-8') for d in docs))
+write(root/'ALL-LAWS.md','# Основные законы и правила: '+a.date+'\n\nЯвные поправки: AMENDMENTS.md. Дополнительные старые уставы — в README.md.\n\n'+'\n\n---\n\n'.join((root/d['path']).read_text(encoding='utf-8').replace('](../../', '](').replace('](README.md)', '](docs/current/README.md)') for d in docs))
 print(json.dumps({'files':len(files),'documents':len(docs),'entries':len(search),'comparisons':sum(bool(c['old']) for c in comparisons)},ensure_ascii=True))
