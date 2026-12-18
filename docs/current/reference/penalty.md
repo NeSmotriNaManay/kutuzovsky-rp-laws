@@ -2,32 +2,6 @@
 
 Материал приложения для изучения и поиска. Комментарии, классификация и извлечённые санкции не заменяют полный текст нормы.
 
-## 17087|9
-
-### term
-
-null
-
-### stars
-
-0
-
-### fine_min
-
-300
-
-### fine_max
-
-300
-
-### currency
-
-$
-
-### conv
-
-False
-
 ## 37646|10.1
 
 ### term
@@ -1666,32 +1640,6 @@ null
 
 False
 
-## 37646|3.4
-
-### term
-
-null
-
-### stars
-
-0
-
-### fine_min
-
-1
-
-### fine_max
-
-1
-
-### currency
-
-$
-
-### conv
-
-False
-
 ## 37646|5.2
 
 ### term
@@ -1718,7 +1666,7 @@ $
 
 False
 
-## 37646|5.6
+## 37646|5.7
 
 ### term
 
@@ -1730,11 +1678,11 @@ null
 
 ### fine_min
 
-1
+14
 
 ### fine_max
 
-1
+14
 
 ### currency
 
@@ -1744,7 +1692,7 @@ $
 
 False
 
-## 37646|6.1
+## 37646|5.7 п. 1
 
 ### term
 
@@ -1752,19 +1700,71 @@ null
 
 ### stars
 
-1
+0
 
 ### fine_min
 
-null
+14
 
 ### fine_max
 
-null
+14
 
 ### currency
 
+$
+
+### conv
+
+False
+
+## 37646|5.7 п. 2
+
+### term
+
 null
+
+### stars
+
+0
+
+### fine_min
+
+14
+
+### fine_max
+
+14
+
+### currency
+
+$
+
+### conv
+
+False
+
+## 37646|5.7 п. 3
+
+### term
+
+null
+
+### stars
+
+0
+
+### fine_min
+
+14
+
+### fine_max
+
+14
+
+### currency
+
+$
 
 ### conv
 
@@ -4634,6 +4634,32 @@ True
 
 ### term
 
+До 40 месяцев лишения свободы
+
+### stars
+
+4
+
+### fine_min
+
+null
+
+### fine_max
+
+null
+
+### currency
+
+null
+
+### conv
+
+True
+
+## 37664|16.11
+
+### term
+
 До 30 месяцев лишения свободы
 
 ### stars
@@ -4656,7 +4682,7 @@ null
 
 False
 
-## 37664|16.11
+## 37664|16.12
 
 ### term
 
@@ -4682,7 +4708,7 @@ null
 
 True
 
-## 37664|16.12
+## 37664|16.13
 
 ### term
 
@@ -4708,7 +4734,7 @@ null
 
 False
 
-## 37664|16.13
+## 37664|16.14
 
 ### term
 
@@ -4717,32 +4743,6 @@ False
 ### stars
 
 5
-
-### fine_min
-
-null
-
-### fine_max
-
-null
-
-### currency
-
-null
-
-### conv
-
-True
-
-## 37664|16.14
-
-### term
-
-До 40 месяцев лишения свободы
-
-### stars
-
-4
 
 ### fine_min
 
@@ -4764,11 +4764,11 @@ True
 
 ### term
 
-До 50 месяцев лишения свободы
+До 40 месяцев лишения свободы
 
 ### stars
 
-5
+4
 
 ### fine_min
 
@@ -4813,6 +4813,32 @@ null
 True
 
 ## 37664|16.17
+
+### term
+
+До 50 месяцев лишения свободы
+
+### stars
+
+5
+
+### fine_min
+
+null
+
+### fine_max
+
+null
+
+### currency
+
+null
+
+### conv
+
+True
+
+## 37664|16.18
 
 ### term
 
@@ -5020,7 +5046,7 @@ null
 
 True
 
-## 37664|16.8
+## 37664|16.9
 
 ### term
 
@@ -5045,32 +5071,6 @@ null
 ### conv
 
 False
-
-## 37664|16.9
-
-### term
-
-До 40 месяцев лишения свободы
-
-### stars
-
-4
-
-### fine_min
-
-null
-
-### fine_max
-
-null
-
-### currency
-
-null
-
-### conv
-
-True
 
 ## 37664|17.1
 
@@ -6727,6 +6727,32 @@ null
 ### fine_max
 
 24
+
+### currency
+
+$
+
+### conv
+
+False
+
+## 51533|9
+
+### term
+
+null
+
+### stars
+
+0
+
+### fine_min
+
+300
+
+### fine_max
+
+300
 
 ### currency
 

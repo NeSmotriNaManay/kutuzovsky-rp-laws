@@ -1,37 +1,37 @@
 {
-  "import_date": "2026-11-20",
+  "import_date": "2026-12-18",
   "source_directory": "C:\\Users\\Рафаэль\\AppData\\Local\\Olegha77 AI\\data\\server_103_Kutuzovskiy",
-  "snapshot": "sources/olegha/2026-11-20",
+  "snapshot": "sources/olegha/2026-12-18",
   "files": [
     {
       "path": "codes.json",
-      "bytes": 2930,
-      "sha256": "051a460f2022e2f2001f4a9263ef0cca7dfee8d906949a96af385a8912297687"
+      "bytes": 2988,
+      "sha256": "81563fd3c0b5388825d684135dedba8e00b9525cdbe888f4e011f0fab18799d2"
     },
     {
       "path": "dict.json",
-      "bytes": 1850775,
-      "sha256": "b2548bfad9287f32cacff2a1c5f6854d74de309b6b9601a75a101030556e2072"
+      "bytes": 1903763,
+      "sha256": "123c1574e6b58738c5a3ee6f5a89f20bb99e0158a52b4c3c601b60cc9e27b712"
     },
     {
       "path": "dossier.json",
-      "bytes": 4068974,
-      "sha256": "efa119a00d0dda1778328f4ac5ec829d451a70413a6ba10850890a3c68581ddb"
+      "bytes": 4140653,
+      "sha256": "2f6d6389d18ba36279c266734b325c9b3ae311302b6b07f844e97140a220903e"
     },
     {
       "path": "home.json",
-      "bytes": 170440,
-      "sha256": "9750d0896c37d7182cb3a32c5baef02baad540aee0d46db58fbc9ba24fd9650f"
+      "bytes": 172065,
+      "sha256": "3e936fa15db133c52316f96a1021f1c82c21b7d9beba9bbae3cce515e5d5972f"
     },
     {
       "path": "laws.json",
-      "bytes": 3749,
-      "sha256": "787334521fde03bba91e732492ec03818bb6198c6dc1a9e7d30a897a557a49a0"
+      "bytes": 3807,
+      "sha256": "967d1104c8ad71141b55245ebf653b620135127f9fcfb1283aae0881f9949d85"
     },
     {
       "path": "penalty.json",
-      "bytes": 33782,
-      "sha256": "6397e89ed82e131b333d3b693de7318e31e0b76bd45df6ef8ebf78733833052f"
+      "bytes": 33892,
+      "sha256": "bc4af8e27dbf337ea532a9be6fdafa8aa25c9da142b4d17ab407ac83b68d3e9c"
     },
     {
       "path": "proc.json",
@@ -40,509 +40,509 @@
     },
     {
       "path": "rules/1.json",
-      "bytes": 58449,
-      "sha256": "20e51c4ca825c7312c0860d132cb3a720a9ccf6fa039a1624c2182ace48b0c7e"
+      "bytes": 81903,
+      "sha256": "1d745bb6c9c725ee5faee8f13485a94e48ae426d8251402db380bf35f8427f20"
     },
     {
       "path": "rules/10.json",
-      "bytes": 7831,
-      "sha256": "b9eb89bb8c988e264bd1661140bb946bfb8ffea1aa669c7cdb0113cf750bb18d"
+      "bytes": 11758,
+      "sha256": "e0de3be8570af7785a64c92a0b6c6513a6bd64db957eb51db6373614914a0ab2"
     },
     {
       "path": "rules/1047.json",
-      "bytes": 5947,
-      "sha256": "639bd635a35c8236e97564151987380e6488e8f3ab8a915db0e18a554df27d66"
+      "bytes": 9396,
+      "sha256": "567869b4f0c61bf257f244e3f7117219e025ca79d915c146cf7c19a4045aee65"
     },
     {
       "path": "rules/11.json",
-      "bytes": 82664,
-      "sha256": "26647f71e252825d3be56f420ad44be2ba3867529575edcfeaa0a8f5adf8db7b"
+      "bytes": 118034,
+      "sha256": "4b516ba676a460a195b37749f3108c1b2bf97c5521c64c9c35f5d6f446ffee3b"
     },
     {
       "path": "rules/12.json",
-      "bytes": 21186,
-      "sha256": "ed87446874d1b9adc5ccd29c1ebd892be307ad49a62eadb12a8eb5f20ef9ed4b"
+      "bytes": 33108,
+      "sha256": "86784c5c3e56a1b983b9ffc6326c05544611b03235c9144eb30168510d187b3f"
     },
     {
       "path": "rules/14.json",
-      "bytes": 9594,
-      "sha256": "29eb738079ede653b6e0369210773dcecf6f66720e006d40a41f523f74d8bc40"
+      "bytes": 15239,
+      "sha256": "8d2b7413ba3dedd81c0d209056e41b5047f01f8c8997f691526789fc89474e11"
     },
     {
       "path": "rules/15.json",
-      "bytes": 17533,
-      "sha256": "96e7bee17141b9883c8515d2b1fccb912a645e3820af68c29056d270f7252c47"
+      "bytes": 26367,
+      "sha256": "83a44d01c3f04aec5307879ed2bc132b892ac08f223748527d2cab9c636112ce"
     },
     {
       "path": "rules/2.json",
-      "bytes": 19902,
-      "sha256": "53eeb665df7afaaab5fccec4719b6abb220596743cfa84d271ae8c4fa54ee1c0"
+      "bytes": 31265,
+      "sha256": "1e9af87d00e8b408c4cf9b71eda8406becc3bb9a9f4f1a7f30f9d0fdc40c1ba2"
     },
     {
       "path": "rules/20184.json",
-      "bytes": 25237,
-      "sha256": "a9578bcc88ed41fd1502599e8713c6e1669a925f87368abd1ed999cfce98460c"
+      "bytes": 22867,
+      "sha256": "eea3b82be71e2079be438ad348853ba100069aab9d148387fc594d6317e29ba2"
     },
     {
       "path": "rules/3.json",
-      "bytes": 33299,
-      "sha256": "053bb080599d011da27a92fe5320e561987f2c9b7417f378850e35193d4916db"
+      "bytes": 49788,
+      "sha256": "00acc0e6b08fb989eeb68fe4dbe1fb46b3bd88822c35d7a87fe2c03a48791496"
     },
     {
       "path": "rules/32940.json",
-      "bytes": 5864,
-      "sha256": "b33fb9b7c76fcfc3e04965fe778b0f99d214897257693fd4a338ee36302403bf"
+      "bytes": 8413,
+      "sha256": "50e406fe401e47458072364bd54345f60e8059e3a7eb4acf3644e5eb27e1bb62"
     },
     {
       "path": "rules/4.json",
-      "bytes": 8930,
-      "sha256": "a9fca6291865d6861f15b2ab7416f091734b7c8a04c88c37bef741e54fdcd54d"
+      "bytes": 13754,
+      "sha256": "671eb0f2259bdb67e7d2244d9d172d12d7600b48a8dc027bd865654186c35a59"
     },
     {
       "path": "rules/5.json",
-      "bytes": 30848,
-      "sha256": "08ded917051996ea9ccba97d5c543519aa3e663da5acb9c5dca6d59c3225eb0c"
+      "bytes": 43951,
+      "sha256": "89c04ee0744274e50aa044d5ee085f5aa3283d3bef6bf7bab09f1a12b88bf689"
     },
     {
       "path": "rules/5353.json",
-      "bytes": 1643,
-      "sha256": "e0cd2067b5ce14c4b8789c984cc9a3edaca0f92e8e41a894460affc6acfb2e65"
+      "bytes": 1869,
+      "sha256": "19f4b49be3588133dff4ab8386f9a04e74e3a59502f5f4cbaf15273cb40e39f0"
     },
     {
       "path": "rules/6.json",
-      "bytes": 7401,
-      "sha256": "01c0394ce7e438d69bf713fab4e6f6c175e3394a5345cb6c7d8aa571cab7a0fe"
+      "bytes": 11098,
+      "sha256": "2fc080056e050a6a4892234051606da62c1720a3de1b836b2f88629fcd94bac3"
     },
     {
       "path": "rules/7.json",
-      "bytes": 19683,
-      "sha256": "a94b7131670d5a67845ab32c468bf22b45dd7799a3b839d6395e7eb26c9c9fea"
+      "bytes": 30045,
+      "sha256": "d0fa935102f1ad587a73ad17641b219abb18557bc3ddb11d6c193d9326ef0ddc"
     },
     {
       "path": "rules_docs.json",
-      "bytes": 1673,
-      "sha256": "8aa139eb6e9b9ee98c7b15da708bd4e4b504e35e7fd358157c4804a71584c129"
+      "bytes": 1729,
+      "sha256": "d3bc48672c5e72ea9cd3f20ef6779b280e70b782e0a63883d5252abf26f6be03"
     },
     {
       "path": "toc/Адв..json",
-      "bytes": 44876,
-      "sha256": "df40cc1e5e9ab2f085ec37c58cfec1c5048ca5c20d97db50b73540ca7fd538e1"
+      "bytes": 43280,
+      "sha256": "3518ec86c08d16d0c98887f4775fdb9a276df23c85aa4c31b0947ee07a623e17"
     },
     {
       "path": "toc/ВС.json",
-      "bytes": 68377,
-      "sha256": "be1baf768e33b210b5db893dc1a2fbefb46fe8ed7e97b35fce9480a58b0c129c"
+      "bytes": 67163,
+      "sha256": "7f838d2da183ae4bee5ca5c694ee28edbedad65850ba5b37db2ceae3e47a1227"
     },
     {
       "path": "toc/Выборы.json",
-      "bytes": 17204,
-      "sha256": "f597d087661b83d2df85232d268236dc716701bba8bbee7ce88da78e2dd18ed7"
+      "bytes": 16561,
+      "sha256": "1f6c796f0b29d90a84c68940c0c064778cb578a21c11eb6e81aa8de2ad3b2d7e"
     },
     {
       "path": "toc/ГД.json",
-      "bytes": 73132,
-      "sha256": "bc24fe440155debeaad9ac5d600210dddd449473ffe4d1e54ddd1c90385a76f6"
+      "bytes": 73991,
+      "sha256": "897dc29780b7faa0bf146474179c80f958d629374abc0c015c6b6f30a9e8d7e8"
     },
     {
       "path": "toc/ГИБДД.json",
-      "bytes": 136074,
-      "sha256": "93b670d0636654256ebd5c496066eb964dff6264640def3b20b9ad16600ddcb3"
+      "bytes": 132905,
+      "sha256": "82ad5fbef08f57f93c9d855255296176b94b53227c888803c230ec64fb04c9e3"
     },
     {
       "path": "toc/Госслуж..json",
-      "bytes": 33731,
-      "sha256": "d867a5eb03272b103ad359666d4f2849c89a1653da5e0320a1a4db9440065dc6"
+      "bytes": 41364,
+      "sha256": "049da09d435e3864d15c0114b368c45383b07064622f2fc5c7cedf8bb026dede"
     },
     {
       "path": "toc/Гостайна.json",
-      "bytes": 35942,
-      "sha256": "6661d8886a25afbb63bf8d0c8840a121b776f3e24d5518c4cc5e512ca37ed9d8"
+      "bytes": 34402,
+      "sha256": "5040eb26f45ef3c1bf76dccd78af6d5b3f29972fd4e0a97316cb530b2b4be4fa"
     },
     {
       "path": "toc/Здрав..json",
-      "bytes": 68140,
-      "sha256": "eeaafad52c3819ab099383131bee8016bf32a2c63236565decadf43f51fb4906"
+      "bytes": 80160,
+      "sha256": "6166e4a03dc5f2d5895e4e2aaf14370264f41b58f6d6704736402c44b2910a19"
     },
     {
       "path": "toc/КоАП.json",
-      "bytes": 184018,
-      "sha256": "2fcedee3d469a82a3b23ccd4e1fae3c86cbba2f11cec5eefb33cdcae913ff497"
+      "bytes": 192904,
+      "sha256": "bff296b9a65caab736671523053ed0eb06a0c0cee4cb0462bfe259eef8f3f021"
     },
     {
       "path": "toc/Конст..json",
-      "bytes": 103236,
-      "sha256": "93c448038b8d3f0b4d88af3f488a110b234d59d31dcd80d3f933a0771234e3ec"
+      "bytes": 97706,
+      "sha256": "f3dad7c0686a4120fa5a473d33bfdcbe10afe38757fa43dee23c8052940f6fcb"
     },
     {
       "path": "toc/Минист..json",
-      "bytes": 118942,
-      "sha256": "6ff893764207232cf6e6d163e1ac37e4fcafc9f3da1dc180e8c628be1210eca5"
+      "bytes": 116696,
+      "sha256": "7e1c6081e57884c37d361204f96fb944ba320a3e6968b8e16418c4edbd819476"
     },
     {
       "path": "toc/НЕПР.json",
-      "bytes": 70584,
-      "sha256": "4334b68d8ee56da4c63b3fc553c93ec626f67057dca3f3d70575a1a610800137"
+      "bytes": 68343,
+      "sha256": "595ce1d96d203a1d8fed2a2cfc02123fcb181593890f6ccc8f459efa3bff5628"
     },
     {
       "path": "toc/Оруж..json",
-      "bytes": 72357,
-      "sha256": "7cfbfc51cd0324068cb54febd4935e84153d52ae41e033adb2509ea3cf6b89d2"
+      "bytes": 71218,
+      "sha256": "244ce254e3d685e251b0314f9d94dc2431e930eaa8d93b9ef176020672e63d93"
     },
     {
       "path": "toc/Парт..json",
-      "bytes": 62807,
-      "sha256": "76fcee606412b401b94e96bcadaaa76768e532e1e9be85c551ac189ea8487c2b"
+      "bytes": 59961,
+      "sha256": "03e94f91a615cc7109c8418941c128fadce8ccaeae3ab153abadc295ae875463"
     },
     {
       "path": "toc/ПДД.json",
-      "bytes": 141909,
-      "sha256": "76a1772ce992be543b9085f63e5a0309724727bf603d2853401d5bb688d4e3c9"
+      "bytes": 142322,
+      "sha256": "e27f31f282d59e497026ce1f19aa8aeac8c5c164282a2668d5867c3f2cb98322"
     },
     {
       "path": "toc/ПК.json",
-      "bytes": 369470,
-      "sha256": "3e9c4e230af20852e5969011fe7c5e7cf770c3be5c07ab666c539c0006bfdf3c"
+      "bytes": 424946,
+      "sha256": "783e177bbfe98edebb0de1a246b9fc6e8efd3190e5b3aec650cde1b33acf79a8"
     },
     {
       "path": "toc/Полиц..json",
-      "bytes": 108746,
-      "sha256": "e8ae1a8f89f4c6942b37c4f72cf1e6e17096cfebd6d6a14121f6b5d7f2b9c648"
+      "bytes": 105359,
+      "sha256": "f5ab8de6d170e864e2d166eee0bab01686253dad003490aaeef7f3d54609ac8f"
     },
     {
       "path": "toc/Прав..json",
-      "bytes": 141569,
-      "sha256": "a05db9c01f3418393fc324a9c86b6272c8ad7dd2c54ed210bfcfc9167fec00b7"
+      "bytes": 137901,
+      "sha256": "9898ddccb13a5a5ce3d24d2608876a98bfbac87abef6f1fe83896f8c9c5cbe29"
     },
     {
       "path": "toc/Предпр..json",
-      "bytes": 31299,
-      "sha256": "e225298c9e160acdb65b39b5ec41fee26e7527695361fd935c06bfdad36c9dd8"
+      "bytes": 31375,
+      "sha256": "3c5ba4350edde328aca9a56e0960a78d994b34885ac4a30a55e54179a79caabb"
     },
     {
       "path": "toc/Прок..json",
-      "bytes": 199154,
-      "sha256": "4c40fb239724296a2cdb91dc0addd9839525312a3e60667dc28239a888c36f65"
+      "bytes": 186210,
+      "sha256": "083b62b0aa4ec1b4cc909d126084f056acf5c686ddb9af7ba33f683f91d393fa"
     },
     {
       "path": "toc/Режим..json",
-      "bytes": 31510,
-      "sha256": "9fa48651ebef7e9ac0d158abe9769782a6fbaf4703fad0cf5a0793b08257c61a"
+      "bytes": 30799,
+      "sha256": "36480edf3cefb40a2b16e0f15703c28ffbe09d5f53d400196377fd8276fee280"
     },
     {
       "path": "toc/СК.json",
-      "bytes": 108087,
-      "sha256": "14dffb8902a543517bcf7a420ccc12fc4627d9578f7f01ff3a48a8e211780881"
+      "bytes": 114379,
+      "sha256": "d2942b2d71fb6eb41e9dafffcab42bd51d5c77ddffe5c5570a5db48cc192ba23"
     },
     {
       "path": "toc/Суд..json",
-      "bytes": 192890,
-      "sha256": "4a970d2f6a0c40c45661bf7f548004228953b4b74fd8b605fdc10d65c4045f94"
+      "bytes": 188815,
+      "sha256": "230abaae2d0c4212b9777f7563448e7010dbcee559331ab42027e71d67d97e21"
     },
     {
       "path": "toc/Терр..json",
-      "bytes": 237775,
-      "sha256": "c39b97bde1406d328c1f721e5357f145232313666afefb721c242ff6a90486f7"
+      "bytes": 284453,
+      "sha256": "c63f06e0260504037f23395a7043410172ddf48934eef7ab395e7dc0fd3fc654"
     },
     {
       "path": "toc/ТК.json",
-      "bytes": 121424,
-      "sha256": "da0d35ff561f4444a619af2cf50ee1ba796bc5f14641a349218267e1d65dffdc"
+      "bytes": 117590,
+      "sha256": "3bbfef8bdc5ff0aa0c9a407a912ae6a3898b4d7257c20a8f9b5debb63a522206"
     },
     {
       "path": "toc/УК.json",
-      "bytes": 266521,
-      "sha256": "a32b7d31873e11fe37965a0048143b69a56911a5aa5cebc80b8189dd6282ffa0"
+      "bytes": 214510,
+      "sha256": "29e9e25dcb1909ad931715c67cd9f4f92248b14620a505e7fa6b35b43a0d3e5f"
     },
     {
       "path": "toc/ФСБ.json",
-      "bytes": 143015,
-      "sha256": "e3d463aeeecb75a69c0aec74da63f648a3623e1326b44f0493f7554129ecae43"
+      "bytes": 137363,
+      "sha256": "4110947337059d4a8a9c3efeebe8c8889ff5d677ed34c364eb93da15259b3694"
     },
     {
       "path": "toc/ФСО.json",
-      "bytes": 85754,
-      "sha256": "f112db13a9dafb9d568483384554cf9974022f5e117b8d35bc26c23ec565ed61"
+      "bytes": 94903,
+      "sha256": "5838bcee898b359e585b52c749021c9a7ac3c3f8823027d2524b63670fd4cc28"
     },
     {
       "path": "toc/Этика.json",
-      "bytes": 88432,
-      "sha256": "14c58e1e37535ce9c7bc332e06da28090264787f95a4e629abeb9287b287ba12"
+      "bytes": 111236,
+      "sha256": "c631ccfbd434abcf8964feeeb9e3660050b57c71030be50ca68a2278967ce179"
     },
     {
       "path": "units.json",
-      "bytes": 3291651,
-      "sha256": "3e17e7d94ff21329115a66ed5354302a4b8a06803b32f69f535ccc7000fbf02f"
+      "bytes": 3348201,
+      "sha256": "cfac0e1121fa9373eada4243e73538efe10a985aacc3b186e48f87735709fa9c"
     }
   ],
   "documents": [
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН«ОБ АДВОКАТУРЕ И АДВОКАТСКОЙ ДЕЯТЕЛЬНОСТИ»",
       "path": "docs/current/law-Адв.md",
-      "source": "sources/olegha/2026-11-20/toc/Адв..json",
+      "source": "sources/olegha/2026-12-18/toc/Адв..json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ВООРУЖЁННЫХ СИЛАХ РО»",
       "path": "docs/current/law-ВС.md",
-      "source": "sources/olegha/2026-11-20/toc/ВС.json",
+      "source": "sources/olegha/2026-12-18/toc/ВС.json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ВЫБОРАХ ПРЕМЬЕР-МИНИСТРА РО»",
       "path": "docs/current/law-Выборы.md",
-      "source": "sources/olegha/2026-11-20/toc/Выборы.json",
+      "source": "sources/olegha/2026-12-18/toc/Выборы.json",
       "kind": "law"
     },
     {
-      "title": "ФКЗ «О Государственной Думе РО»",
+      "title": "ФЕДЕРАЛЬНЫЙ КОНСТИТУЦИОННЫЙ ЗАКОН «О Государственной Думе РО»",
       "path": "docs/current/law-ГД.md",
-      "source": "sources/olegha/2026-11-20/toc/ГД.json",
+      "source": "sources/olegha/2026-12-18/toc/ГД.json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН«О ГОСУДАРСТВЕННОЙ ИНСПЕКЦИИ БЕЗОПАСНОСТИ ДОРОЖНОГО ДВИЖЕНИЯ»",
       "path": "docs/current/law-ГИБДД.md",
-      "source": "sources/olegha/2026-11-20/toc/ГИБДД.json",
+      "source": "sources/olegha/2026-12-18/toc/ГИБДД.json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ГОСУДАРСТВЕННОЙ СЛУЖБЕ РО»",
       "path": "docs/current/law-Госслуж.md",
-      "source": "sources/olegha/2026-11-20/toc/Госслуж..json",
+      "source": "sources/olegha/2026-12-18/toc/Госслуж..json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ГОСУДАРСТВЕННОЙ ТАЙНЕ»",
       "path": "docs/current/law-Гостайна.md",
-      "source": "sources/olegha/2026-11-20/toc/Гостайна.json",
+      "source": "sources/olegha/2026-12-18/toc/Гостайна.json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «ОБ ОХРАНЕ ЗДОРОВЬЯ ГРАЖДАН»",
       "path": "docs/current/law-Здрав.md",
-      "source": "sources/olegha/2026-11-20/toc/Здрав..json",
+      "source": "sources/olegha/2026-12-18/toc/Здрав..json",
       "kind": "law"
     },
     {
       "title": "КОДЕКС РО ОБ АДМИНИСТРАТИВНЫХ ПРАВОНАРУШЕНИЯХ",
       "path": "docs/current/law-КоАП.md",
-      "source": "sources/olegha/2026-11-20/toc/КоАП.json",
+      "source": "sources/olegha/2026-12-18/toc/КоАП.json",
       "kind": "law"
     },
     {
       "title": "Конституция РО",
       "path": "docs/current/law-Конст.md",
-      "source": "sources/olegha/2026-11-20/toc/Конст..json",
+      "source": "sources/olegha/2026-12-18/toc/Конст..json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ КОНСТИТУЦИОННЫЙ ЗАКОН «О ФЕДЕРАЛЬНЫХ МИНИСТЕРСТВАХ РО»",
       "path": "docs/current/law-Минист.md",
-      "source": "sources/olegha/2026-11-20/toc/Минист..json",
+      "source": "sources/olegha/2026-12-18/toc/Минист..json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О НЕПРИКОСНОВЕННОСТИ ДОЛЖНОСТНЫХ ЛИЦ РО»",
       "path": "docs/current/law-НЕПР.md",
-      "source": "sources/olegha/2026-11-20/toc/НЕПР.json",
+      "source": "sources/olegha/2026-12-18/toc/НЕПР.json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «ОБ ОРУЖИИ»",
       "path": "docs/current/law-Оруж.md",
-      "source": "sources/olegha/2026-11-20/toc/Оруж..json",
+      "source": "sources/olegha/2026-12-18/toc/Оруж..json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ПОЛИТИЧЕСКИХ ПАРТИЯХ»",
       "path": "docs/current/law-Парт.md",
-      "source": "sources/olegha/2026-11-20/toc/Парт..json",
+      "source": "sources/olegha/2026-12-18/toc/Парт..json",
       "kind": "law"
     },
     {
       "title": "ПРАВИЛА ДОРОЖНОГО ДВИЖЕНИЯ РО",
       "path": "docs/current/law-ПДД.md",
-      "source": "sources/olegha/2026-11-20/toc/ПДД.json",
+      "source": "sources/olegha/2026-12-18/toc/ПДД.json",
       "kind": "law"
     },
     {
       "title": "ПРОЦЕССУАЛЬНЫЙ КОДЕКС РО",
       "path": "docs/current/law-ПК.md",
-      "source": "sources/olegha/2026-11-20/toc/ПК.json",
+      "source": "sources/olegha/2026-12-18/toc/ПК.json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ПОЛИЦИИ»",
       "path": "docs/current/law-Полиц.md",
-      "source": "sources/olegha/2026-11-20/toc/Полиц..json",
+      "source": "sources/olegha/2026-12-18/toc/Полиц..json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ КОНСТИТУЦИОННЫЙ ЗАКОН «О ПРЕМЬЕР-МИНИСТРЕ РО И ПРАВИТЕЛЬСТВЕ РО»",
       "path": "docs/current/law-Прав.md",
-      "source": "sources/olegha/2026-11-20/toc/Прав..json",
+      "source": "sources/olegha/2026-12-18/toc/Прав..json",
       "kind": "law"
     },
     {
       "title": "Закон “О предпринимательской деятельности РО”",
       "path": "docs/current/law-Предпр.md",
-      "source": "sources/olegha/2026-11-20/toc/Предпр..json",
+      "source": "sources/olegha/2026-12-18/toc/Предпр..json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ПРОКУРАТУРЕ РО»",
       "path": "docs/current/law-Прок.md",
-      "source": "sources/olegha/2026-11-20/toc/Прок..json",
+      "source": "sources/olegha/2026-12-18/toc/Прок..json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ КОНСТИТУЦИОННЫЙ ЗАКОН «О ЧРЕЗВЫЧАЙНОМ И ВОЕННОМ ПОЛОЖЕНИИ»",
       "path": "docs/current/law-Режим.md",
-      "source": "sources/olegha/2026-11-20/toc/Режим..json",
+      "source": "sources/olegha/2026-12-18/toc/Режим..json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О СЛЕДСТВЕННОМ КОМИТЕТЕ РО»",
       "path": "docs/current/law-СК.md",
-      "source": "sources/olegha/2026-11-20/toc/СК.json",
+      "source": "sources/olegha/2026-12-18/toc/СК.json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ КОНСТИТУЦИОННЫЙ ЗАКОН«О СУДЕБНОЙ СИСТЕМЕ РО»",
       "path": "docs/current/law-Суд.md",
-      "source": "sources/olegha/2026-11-20/toc/Суд..json",
+      "source": "sources/olegha/2026-12-18/toc/Суд..json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ГОСУДАРСТВЕННЫХ ТЕРРИТОРИЯХ РО»",
       "path": "docs/current/law-Терр.md",
-      "source": "sources/olegha/2026-11-20/toc/Терр..json",
+      "source": "sources/olegha/2026-12-18/toc/Терр..json",
       "kind": "law"
     },
     {
       "title": "ТРУДОВОЙ КОДЕКС РО",
       "path": "docs/current/law-ТК.md",
-      "source": "sources/olegha/2026-11-20/toc/ТК.json",
+      "source": "sources/olegha/2026-12-18/toc/ТК.json",
       "kind": "law"
     },
     {
       "title": "Уголовный кодекс РО",
       "path": "docs/current/law-УК.md",
-      "source": "sources/olegha/2026-11-20/toc/УК.json",
+      "source": "sources/olegha/2026-12-18/toc/УК.json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ФЕДЕРАЛЬНОЙ СЛУЖБЕ БЕЗОПАСНОСТИ РО»",
       "path": "docs/current/law-ФСБ.md",
-      "source": "sources/olegha/2026-11-20/toc/ФСБ.json",
+      "source": "sources/olegha/2026-12-18/toc/ФСБ.json",
       "kind": "law"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН«О ФЕДЕРАЛЬНОЙ СЛУЖБЕ ОХРАНЫ РО»",
       "path": "docs/current/law-ФСО.md",
-      "source": "sources/olegha/2026-11-20/toc/ФСО.json",
+      "source": "sources/olegha/2026-12-18/toc/ФСО.json",
       "kind": "law"
     },
     {
       "title": "КОДЕКС ЭТИКИ И СЛУЖЕБНОГО ПОВЕДЕНИЯ ГОСУДАРСТВЕННЫХ СЛУЖАЩИХ РО",
       "path": "docs/current/law-Этика.md",
-      "source": "sources/olegha/2026-11-20/toc/Этика.json",
+      "source": "sources/olegha/2026-12-18/toc/Этика.json",
       "kind": "law"
     },
     {
       "title": "Основные правила проекта",
       "path": "docs/current/rules-1.md",
-      "source": "sources/olegha/2026-11-20/rules/1.json",
+      "source": "sources/olegha/2026-12-18/rules/1.json",
       "kind": "rule"
     },
     {
       "title": "Правила проверки на стороннее ПО",
       "path": "docs/current/rules-10.md",
-      "source": "sources/olegha/2026-11-20/rules/10.json",
+      "source": "sources/olegha/2026-12-18/rules/10.json",
       "kind": "rule"
     },
     {
       "title": "Правила захвата цехов и дилеров",
       "path": "docs/current/rules-1047.md",
-      "source": "sources/olegha/2026-11-20/rules/1047.json",
+      "source": "sources/olegha/2026-12-18/rules/1047.json",
       "kind": "rule"
     },
     {
       "title": "Правила государственных организаций",
       "path": "docs/current/rules-11.md",
-      "source": "sources/olegha/2026-11-20/rules/11.json",
+      "source": "sources/olegha/2026-12-18/rules/11.json",
       "kind": "rule"
     },
     {
       "title": "Правила криминальных организаций",
       "path": "docs/current/rules-12.md",
-      "source": "sources/olegha/2026-11-20/rules/12.json",
+      "source": "sources/olegha/2026-12-18/rules/12.json",
       "kind": "rule"
     },
     {
       "title": "Правила военного положения",
       "path": "docs/current/rules-14.md",
-      "source": "sources/olegha/2026-11-20/rules/14.json",
+      "source": "sources/olegha/2026-12-18/rules/14.json",
       "kind": "rule"
     },
     {
-      "title": "Правила нападения / обороны территории Форта",
+      "title": "Правила нападения на территорию Армии",
       "path": "docs/current/rules-15.md",
-      "source": "sources/olegha/2026-11-20/rules/15.json",
+      "source": "sources/olegha/2026-12-18/rules/15.json",
       "kind": "rule"
     },
     {
       "title": "Правила для лидеров фракций",
       "path": "docs/current/rules-2.md",
-      "source": "sources/olegha/2026-11-20/rules/2.json",
+      "source": "sources/olegha/2026-12-18/rules/2.json",
       "kind": "rule"
     },
     {
       "title": "Правила войны за территорию",
       "path": "docs/current/rules-20184.md",
-      "source": "sources/olegha/2026-11-20/rules/20184.json",
+      "source": "sources/olegha/2026-12-18/rules/20184.json",
       "kind": "rule"
     },
     {
       "title": "Правила перехвата поставок",
       "path": "docs/current/rules-3.md",
-      "source": "sources/olegha/2026-11-20/rules/3.json",
+      "source": "sources/olegha/2026-12-18/rules/3.json",
       "kind": "rule"
     },
     {
       "title": "Правила предвыборной гонки",
       "path": "docs/current/rules-32940.md",
-      "source": "sources/olegha/2026-11-20/rules/32940.json",
+      "source": "sources/olegha/2026-12-18/rules/32940.json",
       "kind": "rule"
     },
     {
       "title": "Правила ограбления банков",
       "path": "docs/current/rules-4.md",
-      "source": "sources/olegha/2026-11-20/rules/4.json",
+      "source": "sources/olegha/2026-12-18/rules/4.json",
       "kind": "rule"
     },
     {
       "title": "Правила ограблений и похищений",
       "path": "docs/current/rules-5.md",
-      "source": "sources/olegha/2026-11-20/rules/5.json",
+      "source": "sources/olegha/2026-12-18/rules/5.json",
       "kind": "rule"
     },
     {
       "title": "Правила нападения / обороны Военной базы, Air Drop, Правила поставок",
       "path": "docs/current/rules-5353.md",
-      "source": "sources/olegha/2026-11-20/rules/5353.json",
+      "source": "sources/olegha/2026-12-18/rules/5353.json",
       "kind": "rule"
     },
     {
       "title": "Правила ограбления бизнесов",
       "path": "docs/current/rules-6.md",
-      "source": "sources/olegha/2026-11-20/rules/6.json",
+      "source": "sources/olegha/2026-12-18/rules/6.json",
       "kind": "rule"
     },
     {
       "title": "Форумные правила",
       "path": "docs/current/rules-7.md",
-      "source": "sources/olegha/2026-11-20/rules/7.json",
+      "source": "sources/olegha/2026-12-18/rules/7.json",
       "kind": "rule"
     }
   ],
@@ -559,7 +559,7 @@
       "new": "docs/current/law-ВС.md",
       "entries": 48,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-ВС.diff"
+      "diff": "changes/olegha-2026-12-18/law-ВС.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ВЫБОРАХ ПРЕМЬЕР-МИНИСТРА РО»",
@@ -567,10 +567,10 @@
       "new": "docs/current/law-Выборы.md",
       "entries": 18,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Выборы.diff"
+      "diff": "changes/olegha-2026-12-18/law-Выборы.diff"
     },
     {
-      "title": "ФКЗ «О Государственной Думе РО»",
+      "title": "ФЕДЕРАЛЬНЫЙ КОНСТИТУЦИОННЫЙ ЗАКОН «О Государственной Думе РО»",
       "old": null,
       "new": "docs/current/law-ГД.md",
       "note": "Нет сопоставленного прежнего рабочего документа; материал добавлен, это не утверждение о новизне закона."
@@ -581,15 +581,15 @@
       "new": "docs/current/law-ГИБДД.md",
       "entries": 85,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-ГИБДД.diff"
+      "diff": "changes/olegha-2026-12-18/law-ГИБДД.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ГОСУДАРСТВЕННОЙ СЛУЖБЕ РО»",
       "old": "docs/laws/abd5afc7.md",
       "new": "docs/current/law-Госслуж.md",
-      "entries": 19,
+      "entries": 26,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Госслуж.diff"
+      "diff": "changes/olegha-2026-12-18/law-Госслуж.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ГОСУДАРСТВЕННОЙ ТАЙНЕ»",
@@ -597,23 +597,23 @@
       "new": "docs/current/law-Гостайна.md",
       "entries": 23,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Гостайна.diff"
+      "diff": "changes/olegha-2026-12-18/law-Гостайна.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «ОБ ОХРАНЕ ЗДОРОВЬЯ ГРАЖДАН»",
       "old": "docs/laws/21652f3b.md",
       "new": "docs/current/law-Здрав.md",
-      "entries": 49,
+      "entries": 54,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Здрав.diff"
+      "diff": "changes/olegha-2026-12-18/law-Здрав.diff"
     },
     {
       "title": "КОДЕКС РО ОБ АДМИНИСТРАТИВНЫХ ПРАВОНАРУШЕНИЯХ",
       "old": "docs/codes/c6c2de07.md",
       "new": "docs/current/law-КоАП.md",
-      "entries": 142,
+      "entries": 146,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-КоАП.diff"
+      "diff": "changes/olegha-2026-12-18/law-КоАП.diff"
     },
     {
       "title": "Конституция РО",
@@ -621,7 +621,7 @@
       "new": "docs/current/law-Конст.md",
       "entries": 94,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Конст.diff"
+      "diff": "changes/olegha-2026-12-18/law-Конст.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ КОНСТИТУЦИОННЫЙ ЗАКОН «О ФЕДЕРАЛЬНЫХ МИНИСТЕРСТВАХ РО»",
@@ -629,7 +629,7 @@
       "new": "docs/current/law-Минист.md",
       "entries": 79,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Минист.diff"
+      "diff": "changes/olegha-2026-12-18/law-Минист.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О НЕПРИКОСНОВЕННОСТИ ДОЛЖНОСТНЫХ ЛИЦ РО»",
@@ -637,7 +637,7 @@
       "new": "docs/current/law-НЕПР.md",
       "entries": 39,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-НЕПР.diff"
+      "diff": "changes/olegha-2026-12-18/law-НЕПР.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «ОБ ОРУЖИИ»",
@@ -645,7 +645,7 @@
       "new": "docs/current/law-Оруж.md",
       "entries": 52,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Оруж.diff"
+      "diff": "changes/olegha-2026-12-18/law-Оруж.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ПОЛИТИЧЕСКИХ ПАРТИЯХ»",
@@ -653,7 +653,7 @@
       "new": "docs/current/law-Парт.md",
       "entries": 49,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Парт.diff"
+      "diff": "changes/olegha-2026-12-18/law-Парт.diff"
     },
     {
       "title": "ПРАВИЛА ДОРОЖНОГО ДВИЖЕНИЯ РО",
@@ -661,15 +661,15 @@
       "new": "docs/current/law-ПДД.md",
       "entries": 149,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-ПДД.diff"
+      "diff": "changes/olegha-2026-12-18/law-ПДД.diff"
     },
     {
       "title": "ПРОЦЕССУАЛЬНЫЙ КОДЕКС РО",
       "old": "docs/codes/557b2009.md",
       "new": "docs/current/law-ПК.md",
-      "entries": 216,
+      "entries": 246,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-ПК.diff"
+      "diff": "changes/olegha-2026-12-18/law-ПК.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ПОЛИЦИИ»",
@@ -677,7 +677,7 @@
       "new": "docs/current/law-Полиц.md",
       "entries": 77,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Полиц.diff"
+      "diff": "changes/olegha-2026-12-18/law-Полиц.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ КОНСТИТУЦИОННЫЙ ЗАКОН «О ПРЕМЬЕР-МИНИСТРЕ РО И ПРАВИТЕЛЬСТВЕ РО»",
@@ -685,7 +685,7 @@
       "new": "docs/current/law-Прав.md",
       "entries": 85,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Прав.diff"
+      "diff": "changes/olegha-2026-12-18/law-Прав.diff"
     },
     {
       "title": "Закон “О предпринимательской деятельности РО”",
@@ -693,15 +693,15 @@
       "new": "docs/current/law-Предпр.md",
       "entries": 29,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Предпр.diff"
+      "diff": "changes/olegha-2026-12-18/law-Предпр.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ПРОКУРАТУРЕ РО»",
       "old": "docs/laws/f7709d65.md",
       "new": "docs/current/law-Прок.md",
-      "entries": 139,
+      "entries": 125,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Прок.diff"
+      "diff": "changes/olegha-2026-12-18/law-Прок.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ КОНСТИТУЦИОННЫЙ ЗАКОН «О ЧРЕЗВЫЧАЙНОМ И ВОЕННОМ ПОЛОЖЕНИИ»",
@@ -709,15 +709,15 @@
       "new": "docs/current/law-Режим.md",
       "entries": 24,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Режим.diff"
+      "diff": "changes/olegha-2026-12-18/law-Режим.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О СЛЕДСТВЕННОМ КОМИТЕТЕ РО»",
       "old": "docs/laws/b26baee5.md",
       "new": "docs/current/law-СК.md",
-      "entries": 79,
+      "entries": 84,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-СК.diff"
+      "diff": "changes/olegha-2026-12-18/law-СК.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ КОНСТИТУЦИОННЫЙ ЗАКОН«О СУДЕБНОЙ СИСТЕМЕ РО»",
@@ -725,15 +725,15 @@
       "new": "docs/current/law-Суд.md",
       "entries": 137,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Суд.diff"
+      "diff": "changes/olegha-2026-12-18/law-Суд.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ГОСУДАРСТВЕННЫХ ТЕРРИТОРИЯХ РО»",
       "old": "docs/laws/d7b145dd.md",
       "new": "docs/current/law-Терр.md",
-      "entries": 159,
+      "entries": 173,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Терр.diff"
+      "diff": "changes/olegha-2026-12-18/law-Терр.diff"
     },
     {
       "title": "ТРУДОВОЙ КОДЕКС РО",
@@ -741,7 +741,7 @@
       "new": "docs/current/law-ТК.md",
       "entries": 98,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-ТК.diff"
+      "diff": "changes/olegha-2026-12-18/law-ТК.diff"
     },
     {
       "title": "Уголовный кодекс РО",
@@ -749,7 +749,7 @@
       "new": "docs/current/law-УК.md",
       "entries": 198,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-УК.diff"
+      "diff": "changes/olegha-2026-12-18/law-УК.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН «О ФЕДЕРАЛЬНОЙ СЛУЖБЕ БЕЗОПАСНОСТИ РО»",
@@ -757,31 +757,31 @@
       "new": "docs/current/law-ФСБ.md",
       "entries": 92,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-ФСБ.diff"
+      "diff": "changes/olegha-2026-12-18/law-ФСБ.diff"
     },
     {
       "title": "ФЕДЕРАЛЬНЫЙ ЗАКОН«О ФЕДЕРАЛЬНОЙ СЛУЖБЕ ОХРАНЫ РО»",
       "old": "docs/laws/a62a928d.md",
       "new": "docs/current/law-ФСО.md",
-      "entries": 62,
+      "entries": 72,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-ФСО.diff"
+      "diff": "changes/olegha-2026-12-18/law-ФСО.diff"
     },
     {
       "title": "КОДЕКС ЭТИКИ И СЛУЖЕБНОГО ПОВЕДЕНИЯ ГОСУДАРСТВЕННЫХ СЛУЖАЩИХ РО",
       "old": "docs/codes/a5678cae.md",
       "new": "docs/current/law-Этика.md",
-      "entries": 57,
+      "entries": 76,
       "exact_normalized_containment": 0,
-      "diff": "changes/olegha-2026-11-20/law-Этика.diff"
+      "diff": "changes/olegha-2026-12-18/law-Этика.diff"
     },
     {
       "title": "Основные правила проекта",
       "old": "docs/site/site-10.md",
       "new": "docs/current/rules-1.md",
       "entries": 99,
-      "exact_normalized_containment": 12,
-      "diff": "changes/olegha-2026-11-20/rules-1.diff"
+      "exact_normalized_containment": 11,
+      "diff": "changes/olegha-2026-12-18/rules-1.diff"
     },
     {
       "title": "Правила проверки на стороннее ПО",
@@ -800,16 +800,16 @@
       "old": "sources/snapshot/state-rules-current.txt",
       "new": "docs/current/rules-11.md",
       "entries": 118,
-      "exact_normalized_containment": 33,
-      "diff": "changes/olegha-2026-11-20/rules-11.diff"
+      "exact_normalized_containment": 31,
+      "diff": "changes/olegha-2026-12-18/rules-11.diff"
     },
     {
       "title": "Правила криминальных организаций",
       "old": "docs/rules/ee0cd4f3.md",
       "new": "docs/current/rules-12.md",
-      "entries": 48,
+      "entries": 50,
       "exact_normalized_containment": 12,
-      "diff": "changes/olegha-2026-11-20/rules-12.diff"
+      "diff": "changes/olegha-2026-12-18/rules-12.diff"
     },
     {
       "title": "Правила военного положения",
@@ -817,15 +817,15 @@
       "new": "docs/current/rules-14.md",
       "entries": 20,
       "exact_normalized_containment": 5,
-      "diff": "changes/olegha-2026-11-20/rules-14.diff"
+      "diff": "changes/olegha-2026-12-18/rules-14.diff"
     },
     {
-      "title": "Правила нападения / обороны территории Форта",
+      "title": "Правила нападения на территорию Армии",
       "old": "docs/rules/ed1663b7.md",
       "new": "docs/current/rules-15.md",
       "entries": 35,
       "exact_normalized_containment": 1,
-      "diff": "changes/olegha-2026-11-20/rules-15.diff"
+      "diff": "changes/olegha-2026-12-18/rules-15.diff"
     },
     {
       "title": "Правила для лидеров фракций",
@@ -845,7 +845,7 @@
       "new": "docs/current/rules-3.md",
       "entries": 63,
       "exact_normalized_containment": 8,
-      "diff": "changes/olegha-2026-11-20/rules-3.diff"
+      "diff": "changes/olegha-2026-12-18/rules-3.diff"
     },
     {
       "title": "Правила предвыборной гонки",
@@ -865,7 +865,7 @@
       "new": "docs/current/rules-5.md",
       "entries": 52,
       "exact_normalized_containment": 8,
-      "diff": "changes/olegha-2026-11-20/rules-5.diff"
+      "diff": "changes/olegha-2026-12-18/rules-5.diff"
     },
     {
       "title": "Правила нападения / обороны Военной базы, Air Drop, Правила поставок",
